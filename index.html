@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EliteSpace Interiors - Transforming spaces into luxury masterpieces. Award-winning interior design solutions for residential, commercial, and modular kitchen spaces.">
+    <meta name="keywords" content="luxury interior design, modular kitchen, residential interiors, office design, EliteSpace Interiors, 3D visualization">
+    <meta name="author" content="EliteSpace Interiors">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="EliteSpace Interiors | Transforming Spaces Into Masterpieces">
+    <meta property="og:description" content="Elevate your living with premium residential & commercial interior design services. Custom luxury solutions tailored to your unique taste.">
+    <meta property="og:image" content="./assets/images/hero.png">
+    <meta property="og:type" content="website">
+    
+    <title>EliteSpace Interiors | Premium Luxury Interior Design</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme"> <!-- Dark Theme default for luxury aesthetic -->
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-gold">Elite</span>Space
+            </a>
+            
+            <!-- Desktop Nav Links -->
+            <nav class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#why-choose-us" class="nav-link">Why Us</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#process" class="nav-link">Process</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                
+                <!-- CTA Button -->
+                <a href="#contact" class="btn btn-nav">Consult Now</a>
+                
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Dropdown Menu -->
+        <div class="mobile-menu">
+            <a href="#home" class="mobile-nav-link">Home</a>
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#services" class="mobile-nav-link">Services</a>
+            <a href="#portfolio" class="mobile-nav-link">Portfolio</a>
+            <a href="#why-choose-us" class="mobile-nav-link">Why Us</a>
+            <a href="#pricing" class="mobile-nav-link">Pricing</a>
+            <a href="#process" class="mobile-nav-link">Process</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+            <a href="#contact" class="btn btn-mobile-cta">Consult Now</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg">
+                <img src="./assets/images/hero.png" alt="Luxury Living Room Interior Design" class="hero-image">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content container">
+                <span class="hero-tagline fade-in">Award-Winning Interior Studio</span>
+                <h1 class="hero-heading fade-in">Transforming Spaces Into <span class="highlight">Masterpieces</span></h1>
+                <p class="hero-subheading fade-in">Modern and luxury interior design solutions meticulously tailored for homes, boutique offices, and premium commercial spaces.</p>
+                <div class="hero-actions fade-in">
+                    <a href="#contact" class="btn btn-primary">Get Free Consultation <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#portfolio" class="btn btn-secondary">View Projects</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="scroll-text">Scroll Down</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container grid-2">
+                <div class="about-img-container reveal-left">
+                    <div class="about-img-frame">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="EliteSpace Luxury Lounge" class="about-img-main">
+                        <div class="experience-badge">
+                            <span class="exp-num" data-target="15">0</span>
+                            <span class="exp-text">Years of<br>Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal-right">
+                    <span class="section-tag">About Our Studio</span>
+                    <h2 class="section-title">Crafting Elegant Environments That Inspire</h2>
+                    <p class="about-description">At EliteSpace Interiors, we believe that an interior space is a reflection of the soul. For over 15 years, our studio has worked alongside selective clients to transform standard architectures into spectacular, functional works of art.</p>
+                    
+                    <div class="about-pillars">
+                        <div class="pillar">
+                            <div class="pillar-icon"><i class="fa-solid fa-bullseye"></i></div>
+                            <div class="pillar-text">
+                                <h3>Our Mission</h3>
+                                <p>To fuse architectural precision with elegant artistry, delivering highly customized interior solutions that enrich lives and enhance efficiency.</p>
+                            </div>
+                        </div>
+                        <div class="pillar">
+                            <div class="pillar-icon"><i class="fa-solid fa-eye"></i></div>
+                            <div class="pillar-text">
+                                <h3>Our Vision</h3>
+                                <p>To set new standards in global interior luxury, championing sustainable, innovative, and visually timeless design environments.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-count" data-target="450">0</span><span class="stat-plus">+</span>
+                            <p class="stat-label">Projects Completed</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-count" data-target="25">0</span><span class="stat-plus">+</span>
+                            <p class="stat-label">Design Experts</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-count" data-target="100">0</span><span class="stat-plus">%</span>
+                            <p class="stat-label">Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section section-padding section-bg">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="section-tag">Our Expertise</span>
+                    <h2 class="section-title">Signature Design Services</h2>
+                    <p class="section-subtitle">We design bespoke spaces with extreme precision, utilizing state-of-the-art materials and master craftsmanship.</p>
+                </div>
+                
+                <div class="services-grid grid-3">
+                    <!-- Service 1 -->
+                    <div class="service-card reveal-up">
+                        <div class="service-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80" alt="Residential Interior Design" class="service-img">
+                            <div class="service-overlay"></div>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                            <h3>Residential Design</h3>
+                            <p>From contemporary penthouses to luxury suburban estates, we craft homes that marry comfort with visual grandeur.</p>
+                            <a href="#contact" class="service-link">Inquire Service <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 2 -->
+                    <div class="service-card reveal-up">
+                        <div class="service-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80" alt="Commercial Interior Design" class="service-img">
+                            <div class="service-overlay"></div>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon"><i class="fa-solid fa-briefcase"></i></div>
+                            <h3>Commercial Design</h3>
+                            <p>Inspiring workplace designs, luxury corporate offices, and premium retail interiors that stimulate productivity and boost brand value.</p>
+                            <a href="#contact" class="service-link">Inquire Service <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 3 -->
+                    <div class="service-card reveal-up">
+                        <div class="service-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="Modular Kitchen Design" class="service-img">
+                            <div class="service-overlay"></div>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon"><i class="fa-solid fa-kitchen-set"></i></div>
+                            <h3>Modular Kitchens</h3>
+                            <p>Sleek, ergonomic, European-style smart kitchens optimized for premium spacing, workflow, and stunning aesthetics.</p>
+                            <a href="#contact" class="service-link">Inquire Service <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 4 -->
+                    <div class="service-card reveal-up">
+                        <div class="service-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=600&q=80" alt="Bedroom Design" class="service-img">
+                            <div class="service-overlay"></div>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon"><i class="fa-solid fa-bed"></i></div>
+                            <h3>Bedroom Design</h3>
+                            <p>Private luxury sanctuaries. We craft sophisticated master suites featuring custom lighting, textures, and bespoke headboards.</p>
+                            <a href="#contact" class="service-link">Inquire Service <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 5 -->
+                    <div class="service-card reveal-up">
+                        <div class="service-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80" alt="Living Room Design" class="service-img">
+                            <div class="service-overlay"></div>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon"><i class="fa-solid fa-couch"></i></div>
+                            <h3>Living Room Design</h3>
+                            <p>The core of the home. Dynamic, comfortable, and luxury living setups designed to entertain guests and foster premium relaxation.</p>
+                            <a href="#contact" class="service-link">Inquire Service <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 6 -->
+                    <div class="service-card reveal-up">
+                        <div class="service-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=600&q=80" alt="3D Visualization" class="service-img">
+                            <div class="service-overlay"></div>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon"><i class="fa-solid fa-cubes"></i></div>
+                            <h3>3D Visualization</h3>
+                            <p>High-fidelity, photorealistic 3D rendering and VR walk-throughs allowing you to tour your custom space before execution begins.</p>
+                            <a href="#contact" class="service-link">Inquire Service <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio/Gallery Section -->
+        <section id="portfolio" class="portfolio-section section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="section-tag">Featured Works</span>
+                    <h2 class="section-title">Our Masterpiece Gallery</h2>
+                    <p class="section-subtitle">Browse our award-winning curation of premium projects, displaying excellence in architecture and luxury finishings.</p>
+                </div>
+                
+                <!-- Category Filter -->
+                <div class="portfolio-filter reveal-up">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="living">Living Rooms</button>
+                    <button class="filter-btn" data-filter="bedroom">Bedrooms</button>
+                    <button class="filter-btn" data-filter="kitchen">Kitchens</button>
+                    <button class="filter-btn" data-filter="commercial">Commercial</button>
+                </div>
+                
+                <!-- Portfolio Grid -->
+                <div class="portfolio-grid grid-3-gapless reveal-up">
+                    <!-- Project 1 -->
+                    <div class="portfolio-item" data-category="living">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="The Luxe Lounge Project" class="portfolio-img">
+                        <div class="portfolio-info-overlay">
+                            <span class="project-cat">Living Room</span>
+                            <h3 class="project-title">The Luxe Lounge</h3>
+                            <p class="project-desc">A premium gold-accented fireplace living area featuring custom velvet furnishings.</p>
+                            <span class="view-project-btn"><i class="fa-solid fa-expand"></i> View Detail</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="portfolio-item" data-category="bedroom">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80" alt="Royal Penthouse Suite" class="portfolio-img">
+                        <div class="portfolio-info-overlay">
+                            <span class="project-cat">Bedroom</span>
+                            <h3 class="project-title">Royal Penthouse Suite</h3>
+                            <p class="project-desc">Minimalist, luxury sanctuary with panoramic cityscape glazing.</p>
+                            <span class="view-project-btn"><i class="fa-solid fa-expand"></i> View Detail</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="portfolio-item" data-category="kitchen">
+                        <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80" alt="Calacatta Gold Smart Kitchen" class="portfolio-img">
+                        <div class="portfolio-info-overlay">
+                            <span class="project-cat">Kitchen</span>
+                            <h3 class="project-title">Calacatta Smart Kitchen</h3>
+                            <p class="project-desc">Italian white marble island combined with elegant dark charcoal cabinetry.</p>
+                            <span class="view-project-btn"><i class="fa-solid fa-expand"></i> View Detail</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 4 -->
+                    <div class="portfolio-item" data-category="commercial">
+                        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=80" alt="Vanguard Executive Office" class="portfolio-img">
+                        <div class="portfolio-info-overlay">
+                            <span class="project-cat">Commercial</span>
+                            <h3 class="project-title">Vanguard Exec HQ</h3>
+                            <p class="project-desc">Corporate lounge designed with ergonomics, glass panels, and live green walls.</p>
+                            <span class="view-project-btn"><i class="fa-solid fa-expand"></i> View Detail</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 5 -->
+                    <div class="portfolio-item" data-category="living">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="Warm Amber Residence" class="portfolio-img">
+                        <div class="portfolio-info-overlay">
+                            <span class="project-cat">Living Room</span>
+                            <h3 class="project-title">Warm Amber Residence</h3>
+                            <p class="project-desc">Mid-century modern design tailored with wood panels and elegant brass lines.</p>
+                            <span class="view-project-btn"><i class="fa-solid fa-expand"></i> View Detail</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 6 -->
+                    <div class="portfolio-item" data-category="kitchen">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Minimalist Copper Culinary" class="portfolio-img">
+                        <div class="portfolio-info-overlay">
+                            <span class="project-cat">Kitchen</span>
+                            <h3 class="project-title">Copper Culinary</h3>
+                            <p class="project-desc">Contemporary open kitchen featuring custom brushed copper handles and lighting.</p>
+                            <span class="view-project-btn"><i class="fa-solid fa-expand"></i> View Detail</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section id="why-choose-us" class="why-section section-padding section-bg">
+            <div class="container grid-2 align-center">
+                <div class="why-content reveal-left">
+                    <span class="section-tag">Why EliteSpace</span>
+                    <h2 class="section-title">The Art of Flawless Execution</h2>
+                    <p class="why-description">We combine unparalleled architectural insight with a client-centered methodology to deliver luxury interiors on time, every time.</p>
+                    
+                    <div class="features-list">
+                        <!-- Feature 1 -->
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-pencil-ruler"></i></div>
+                            <div class="feature-details">
+                                <h3>Experienced Architects & Designers</h3>
+                                <p>Our team comprises award-winning interior designers and project engineers with combined decades of premium residential experience.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 2 -->
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-sliders"></i></div>
+                            <div class="feature-details">
+                                <h3>Fully Customized Solutions</h3>
+                                <p>No pre-made templates. We analyze your structural space and personal style to create a design uniquely tailored for you.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 3 -->
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-wallet"></i></div>
+                            <div class="feature-details">
+                                <h3>Affordable Luxury Pricing</h3>
+                                <p>Uncompromised premium quality at transparent and competitive prices. Direct tie-ups with premium luxury manufacturers.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 4 -->
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div class="feature-details">
+                                <h3>Strict On-Time Delivery</h3>
+                                <p>We respect deadlines. Through advanced project management systems, we consistently deliver projects within agreed timelines.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 5 -->
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+                            <div class="feature-details">
+                                <h3>100% Client Satisfaction</h3>
+                                <p>We don't step away from a project until every single detail meets your standard and aligns with your dream vision.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="why-visual-container reveal-right">
+                    <div class="why-collage">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=700&q=80" alt="Luxury Lounge Project Showcase" class="why-img-large">
+                        <div class="satisfaction-badge">
+                            <div class="badge-star"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            <p class="badge-tag">5 Star Luxury Agency</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="section-tag">Client Reviews</span>
+                    <h2 class="section-title">Words From Our Prestigious Clients</h2>
+                    <p class="section-subtitle">Hear directly from the property owners and entrepreneurs who transformed their properties with us.</p>
+                </div>
+                
+                <div class="testimonials-grid grid-3 reveal-up">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Working with EliteSpace was an absolute pleasure. They took our vague thoughts about the living room layout and transformed it into a stunning, bronze-themed masterpiece that blows our guests away."</p>
+                        <div class="client-info">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&h=150&q=80" alt="Sophia Mitchell" class="client-avatar">
+                            <div>
+                                <h4 class="client-name">Sophia Mitchell</h4>
+                                <p class="client-title">Penthouse Owner, Bangalore</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card featured-testimonial">
+                        <div class="testimonial-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"As a tech CEO, I wanted our headquarters design to scream innovation yet maintain high physical comfort. EliteSpace delivered exactly that. Their execution workflow and timing was flawless. High-quality work!"</p>
+                        <div class="client-info">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&h=150&q=80" alt="Rajeev Sen" class="client-avatar">
+                            <div>
+                                <h4 class="client-name">Rajeev Sen</h4>
+                                <p class="client-title">Founder, NexGen Tech</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Their modular kitchen design completely revolutionized how we cook. The integrated German fittings and premium white marble look represent pure kitchen luxury. Well worth every rupee spent!"</p>
+                        <div class="client-info">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150&q=80" alt="Priya Nair" class="client-avatar">
+                            <div>
+                                <h4 class="client-name">Priya Nair</h4>
+                                <p class="client-title">Villa Owner, Hyderabad</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Packages -->
+        <section id="pricing" class="pricing-section section-padding section-bg">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="section-tag">Pricing Plans</span>
+                    <h2 class="section-title">Transparent Luxury Packages</h2>
+                    <p class="section-subtitle">Choose a tier that fits your requirement. All packages feature custom modifications and design coordination.</p>
+                </div>
+                
+                <div class="pricing-grid grid-3 reveal-up">
+                    <!-- Basic -->
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <span class="package-name">Essential Suite</span>
+                            <div class="price">
+                                <span class="currency">₹</span><span class="amount">2.5L</span><span class="prefix">Starting</span>
+                            </div>
+                            <p class="package-desc">Ideal for styling and refreshing individual rooms or modern 1BHK layouts.</p>
+                        </div>
+                        <div class="pricing-body">
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> Complete 3D Room Visualizations</li>
+                                <li><i class="fa-solid fa-check"></i> Modular Furniture Selections</li>
+                                <li><i class="fa-solid fa-check"></i> Color Palette & Paint Consultations</li>
+                                <li><i class="fa-solid fa-check"></i> Premium Lighting Recommendations</li>
+                                <li><i class="fa-solid fa-check"></i> Material Sourcing Guide</li>
+                                <li class="disabled"><i class="fa-solid fa-xmark"></i> Dedicated Project Supervisor</li>
+                                <li class="disabled"><i class="fa-solid fa-xmark"></i> Custom Built-in Cabinetry</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-footer">
+                            <a href="#contact" class="btn btn-outline-primary select-plan-btn" data-plan="Essential Suite">Select Package</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Premium -->
+                    <div class="pricing-card featured-pricing">
+                        <div class="featured-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <span class="package-name">Signature Residence</span>
+                            <div class="price">
+                                <span class="currency">₹</span><span class="amount">5.5L</span><span class="prefix">Starting</span>
+                            </div>
+                            <p class="package-desc">Perfect complete styling and renovation for standard 2/3 BHK apartments.</p>
+                        </div>
+                        <div class="pricing-body">
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> Detailed 3D Renders & Virtual Walkthroughs</li>
+                                <li><i class="fa-solid fa-check"></i> Premium Modular Kitchen Setup</li>
+                                <li><i class="fa-solid fa-check"></i> Customized False Ceilings with Cove LEDs</li>
+                                <li><i class="fa-solid fa-check"></i> Tailored Bedroom & Living Furnishings</li>
+                                <li><i class="fa-solid fa-check"></i> 1-Year Structural Guarantee</li>
+                                <li><i class="fa-solid fa-check"></i> Weekly Site Supervisor Visits</li>
+                                <li class="disabled"><i class="fa-solid fa-xmark"></i> Custom Smart Home Systems</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-footer">
+                            <a href="#contact" class="btn btn-primary select-plan-btn" data-plan="Signature Residence">Select Package</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Luxury -->
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <span class="package-name">Imperial Estate</span>
+                            <div class="price">
+                                <span class="currency">₹</span><span class="amount">12.5L</span><span class="prefix">Starting</span>
+                            </div>
+                            <p class="package-desc">Bespoke luxury overhaul for villas, duplexes, penthouses, and executive offices.</p>
+                        </div>
+                        <div class="pricing-body">
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> VIP Unlimited Architectural Revisions</li>
+                                <li><i class="fa-solid fa-check"></i> Italian Marble & Ultra-Premium Finishings</li>
+                                <li><i class="fa-solid fa-check"></i> Smart Home IoT Integrated Systems</li>
+                                <li><i class="fa-solid fa-check"></i> Bespoke Custom Handcrafted Furniture</li>
+                                <li><i class="fa-solid fa-check"></i> Dedicated 24/7 Project Manager</li>
+                                <li><i class="fa-solid fa-check"></i> Lifetime Maintenance Partnership</li>
+                                <li><i class="fa-solid fa-check"></i> VIP Global Material Import Access</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-footer">
+                            <a href="#contact" class="btn btn-outline-primary select-plan-btn" data-plan="Imperial Estate">Select Package</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section id="process" class="process-section section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="section-tag">Our Workflow</span>
+                    <h2 class="section-title">The Five Steps to Luxury</h2>
+                    <p class="section-subtitle">We have refined a flawless execution pipeline that guarantees accuracy, budget tracking, and beauty.</p>
+                </div>
+                
+                <div class="process-timeline reveal-up">
+                    <!-- Connection Line -->
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Step 1 -->
+                    <div class="timeline-step">
+                        <div class="step-number">01</div>
+                        <div class="step-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h3>Consultation</h3>
+                        <p>We sit down with you to explore your ideas, requirements, color profiles, and visual preferences, establishing a robust design direction.</p>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="timeline-step">
+                        <div class="step-number">02</div>
+                        <div class="step-icon"><i class="fa-solid fa-map-and-list"></i></div>
+                        <h3>Planning</h3>
+                        <p>We measure the dimensions of the space, analyze natural lighting paths, model zoning partitions, and lock in budget limits.</p>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div class="timeline-step">
+                        <div class="step-number">03</div>
+                        <div class="step-icon"><i class="fa-solid fa-swatchbook"></i></div>
+                        <h3>Design</h3>
+                        <p>Our experts create state-of-the-art 3D visualizations, material boards, and detailed layout grids for your final sign-off.</p>
+                    </div>
+                    
+                    <!-- Step 4 -->
+                    <div class="timeline-step">
+                        <div class="step-number">04</div>
+                        <div class="step-icon"><i class="fa-solid fa-hammer"></i></div>
+                        <h3>Execution</h3>
+                        <p>Our skilled craftsmen, carpenters, and electricians assemble structural frames, install custom items, and style details.</p>
+                    </div>
+                    
+                    <!-- Step 5 -->
+                    <div class="timeline-step">
+                        <div class="step-number">05</div>
+                        <div class="step-icon"><i class="fa-solid fa-key"></i></div>
+                        <h3>Delivery</h3>
+                        <p>We clean the space, double-check all fittings, and formally hand over your completed dream sanctuary with a luxury certificate.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding section-bg">
+            <div class="container grid-2">
+                <div class="contact-info-panel reveal-left">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Let’s Design Your Masterpiece</h2>
+                    <p class="contact-intro">Have a space that needs a luxury makeover? Contact us today to schedule your complimentary structural consultation with our chief design architect.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="method-details">
+                                <span>Phone Number</span>
+                                <a href="tel:+919876543210">+91 98765 43210</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="method-details">
+                                <span>Email Address</span>
+                                <a href="mailto:design@elitespace.com">design@elitespace.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="method-details">
+                                <span>Design Studio Location</span>
+                                <p>EliteSpace Mansion, 4th Floor, Jubilee Hills Road No. 36, Hyderabad, India</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Map Placeholder -->
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.827222560888!2d78.40693531535749!3d17.432049388052957!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb90c8b9fb6c81%3A0x6b2e1bf3d33f7cbb!2sJubilee%20Hills%20Road%20No.%2036!5e0!3m2!1sen!2sin!4v1687593259837!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="EliteSpace Location Map">
+                        </iframe>
+                    </div>
+                </div>
+                
+                <div class="contact-form-panel reveal-right">
+                    <form id="contact-form" class="contact-form" autocomplete="off">
+                        <h3>Book Free Consultation</h3>
+                        <p class="form-sub">Fill out the brief questionnaire and our representative will reach out in 24 hours.</p>
+                        
+                        <div class="form-group">
+                            <input type="text" id="form-name" required placeholder=" ">
+                            <label for="form-name"><i class="fa-solid fa-user"></i> Full Name</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="form-email" required placeholder=" ">
+                            <label for="form-email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="form-phone" required placeholder=" ">
+                            <label for="form-phone"><i class="fa-solid fa-phone"></i> Phone Number</label>
+                        </div>
+
+                        <div class="form-group">
+                            <select id="form-plan" required>
+                                <option value="" disabled selected hidden></option>
+                                <option value="essential">Essential Suite (₹2.5L+)</option>
+                                <option value="signature">Signature Residence (₹5.5L+)</option>
+                                <option value="imperial">Imperial Estate (₹12.5L+)</option>
+                                <option value="custom">Custom Commercial / Other</option>
+                            </select>
+                            <label for="form-plan" class="select-label"><i class="fa-solid fa-layer-group"></i> Interested Package</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="form-message" rows="4" placeholder=" " required></textarea>
+                            <label for="form-message"><i class="fa-solid fa-pen"></i> Tell us about your space...</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Submit Request <i class="fa-solid fa-paper-plane"></i></span>
+                            <div class="loader"></div>
+                        </button>
+                        
+                        <div class="form-status-msg" id="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-top container">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo"><span class="logo-gold">Elite</span>Space</a>
+                <p class="footer-desc">Crafting iconic modern and classic luxury interiors. Empowered by design innovation and master execution.</p>
+                <div class="footer-socials">
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://pinterest.com" target="_blank" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Studio</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#portfolio">Project Gallery</a></li>
+                    <li><a href="#pricing">Luxury Packages</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Residential Design</a></li>
+                    <li><a href="#services">Commercial Design</a></li>
+                    <li><a href="#services">Modular Kitchens</a></li>
+                    <li><a href="#services">Master Bedrooms</a></li>
+                    <li><a href="#services">3D Visualization</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Subscribe to our catalog for seasonal luxury design insights.</p>
+                <form id="newsletter-form" class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required aria-label="Newsletter email">
+                    <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+                <span class="newsletter-status" id="newsletter-msg"></span>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p class="copyright">&copy; 2026 EliteSpace Interiors. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919876543210?text=Hi%20EliteSpace%20Interiors%2C%20I%20would%20like%20to%20get%20a%20consultation%20for%20my%20property." 
+       class="whatsapp-float-btn" 
+       target="_blank" 
+       rel="noopener"
+       aria-label="Contact on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="wa-tooltip">Chat with Architect</span>
+        <span class="wa-ping-indicator"></span>
+    </a>
+
+    <!-- Lightbox Popup for Gallery -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Enlarged Portfolio Project">
+        <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
