@@ -265,68 +265,375 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
     /* ==========================================================================
-       10. CONTACT FORM SUBMISSION FEEDBACK
+       10. CONTACT FORM DATABASE SUBMISSION
        ========================================================================== */
     const contactForm = document.getElementById('contact-form');
-    const submitBtn = contactForm.querySelector('.btn-submit');
-    const submitText = submitBtn.querySelector('span');
-    const loader = submitBtn.querySelector('.loader');
-    const formStatus = document.getElementById('form-status');
+    if (contactForm) {
+        const submitBtn = contactForm.querySelector('.btn-submit');
+        const submitText = submitBtn ? submitBtn.querySelector('span') : null;
+        const loader = submitBtn ? submitBtn.querySelector('.loader') : null;
+        const formStatus = document.getElementById('form-status');
 
-    contactForm.addEventListener('submit', (e) => {
-        e.preventDefault(); // Prevent standard page load action
-        
-        // UI Visual states
-        submitText.style.display = 'none';
-        loader.style.display = 'block';
-        submitBtn.disabled = true;
-        
-        // Hide previous status messages
-        formStatus.classList.remove('success', 'error');
-        formStatus.style.display = 'none';
-
-        // Get values
-        const clientName = document.getElementById('form-name').value;
-
-        // Simulate API dispatch latency
-        setTimeout(() => {
-            // Restore buttons
-            loader.style.display = 'none';
-            submitText.style.display = 'inline-flex';
-            submitBtn.disabled = false;
-
-            // Simple validation success trigger simulation
-            formStatus.classList.add('success');
-            formStatus.innerText = `Thank you, ${clientName}! Your luxury consultation has been booked successfully. Our chief architect will call you shortly.`;
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
             
-            // Reset fields
-            contactForm.reset();
-        }, 2000);
-    });
+            if (submitText) submitText.style.display = 'none';
+            if (loader) loader.style.display = 'block';
+            if (submitBtn) submitBtn.disabled = true;
+            
+            if (formStatus) {
+                formStatus.classList.remove('success', 'error');
+                formStatus.style.display = 'none';
+            }
 
+            const formData = {
+                name: document.getElementById('form-name').value,
+                email: document.getElementById('form-email').value,
+                phone: document.getElementById('form-phone').value,
+                package: document.getElementById('form-plan').value,
+                message: document.getElementById('form-message').value
+            };
+
+            try {
+                const response = await fetch('/api/consultations', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(formData)
+                });
+                const data = await response.json();
+
+                if (loader) loader.style.display = 'none';
+                if (submitText) submitText.style.display = 'inline-flex';
+                if (submitBtn) submitBtn.disabled = false;
+
+                if (formStatus) {
+                    formStatus.style.display = 'block';
+                    if (response.ok && data.success) {
+                        formStatus.classList.add('success');
+                        formStatus.innerText = data.message;
+                        contactForm.reset();
+                    } else {
+                        formStatus.classList.add('error');
+                        formStatus.innerText = data.message || 'Failed to send request. Please try again.';
+                    }
+                }
+            } catch (err) {
+                console.error('Submission error:', err);
+                if (loader) loader.style.display = 'none';
+                if (submitText) submitText.style.display = 'inline-flex';
+                if (submitBtn) submitBtn.disabled = false;
+                if (formStatus) {
+                    formStatus.style.display = 'block';
+                    formStatus.classList.add('error');
+                    formStatus.innerText = 'Network error. Please check your connection and try again.';
+                }
+            }
+        });
+    }
 
     /* ==========================================================================
-       11. NEWSLETTER FORM SIMULATION
+       11. NEWSLETTER DATABASE SUBMISSION
        ========================================================================== */
     const newsletterForm = document.getElementById('newsletter-form');
     const newsletterMsg = document.getElementById('newsletter-msg');
 
-    newsletterForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        
-        newsletterMsg.classList.remove('success', 'error');
-        newsletterMsg.style.display = 'block';
-        
-        const emailInput = newsletterForm.querySelector('input').value;
+    if (newsletterForm) {
+        newsletterForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            if (newsletterMsg) {
+                newsletterMsg.classList.remove('success', 'error');
+                newsletterMsg.style.display = 'block';
+                newsletterMsg.innerText = 'Subscribing...';
+            }
+            
+            const emailInput = newsletterForm.querySelector('input').value;
 
-        // Simulate fast subscribe response
-        newsletterMsg.classList.add('success');
-        newsletterMsg.innerText = "Subscribed to design catalog!";
-        newsletterForm.reset();
-        
-        setTimeout(() => {
-            newsletterMsg.style.display = 'none';
-        }, 4000);
-    });
+            try {
+                const response = await fetch('/api/subscribe', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email: emailInput })
+                });
+                const data = await response.json();
+
+                if (newsletterMsg) {
+                    if (response.ok && data.success) {
+                        newsletterMsg.classList.add('success');
+                        newsletterMsg.innerText = data.message;
+                        newsletterForm.reset();
+                    } else {
+                        newsletterMsg.classList.add('error');
+                        newsletterMsg.innerText = data.message || 'Failed to subscribe.';
+                    }
+                }
+            } catch (err) {
+                if (newsletterMsg) {
+                    newsletterMsg.classList.add('error');
+                    newsletterMsg.innerText = 'Network error.';
+                }
+            }
+
+            setTimeout(() => {
+                if (newsletterMsg) newsletterMsg.style.display = 'none';
+            }, 5000);
+        });
+    }
+
+    /* ==========================================================================
+       12. AUTHENTICATION (LOGIN & REGISTRATION) LOGIC
+       ========================================================================== */
+    const authModal = document.getElementById('auth-modal');
+    const openAuthBtn = document.getElementById('open-auth-btn');
+    const authCloseBtn = document.getElementById('auth-modal-close');
+    const tabLoginBtn = document.getElementById('tab-login-btn');
+    const tabRegisterBtn = document.getElementById('tab-register-btn');
+    const authLoginForm = document.getElementById('auth-login-form');
+    const authRegisterForm = document.getElementById('auth-register-form');
+    const loginStatusMsg = document.getElementById('login-status-msg');
+    const regStatusMsg = document.getElementById('reg-status-msg');
+    const userProfileBadge = document.getElementById('user-profile-badge');
+    const userNameDisplay = document.getElementById('user-name-display');
+    const adminPortalBtn = document.getElementById('admin-portal-btn');
+    const logoutBtn = document.getElementById('logout-btn');
+
+    // State management
+    let currentUser = JSON.parse(localStorage.getItem('elitespace_user') || 'null');
+
+    function updateAuthUI() {
+        if (currentUser) {
+            if (openAuthBtn) openAuthBtn.style.display = 'none';
+            if (userProfileBadge) userProfileBadge.style.display = 'flex';
+            if (userNameDisplay) userNameDisplay.innerText = currentUser.name.split(' ')[0];
+            if (adminPortalBtn) {
+                adminPortalBtn.style.display = (currentUser.role === 'admin') ? 'inline-flex' : 'none';
+            }
+        } else {
+            if (openAuthBtn) openAuthBtn.style.display = 'inline-flex';
+            if (userProfileBadge) userProfileBadge.style.display = 'none';
+        }
+    }
+
+    updateAuthUI();
+
+    // Modal Toggle
+    if (openAuthBtn) {
+        openAuthBtn.addEventListener('click', () => {
+            if (authModal) authModal.style.display = 'flex';
+        });
+    }
+    if (authCloseBtn) {
+        authCloseBtn.addEventListener('click', () => {
+            if (authModal) authModal.style.display = 'none';
+        });
+    }
+    if (authModal) {
+        authModal.addEventListener('click', (e) => {
+            if (e.target === authModal) authModal.style.display = 'none';
+        });
+    }
+
+    // Tabs Switch
+    if (tabLoginBtn && tabRegisterBtn) {
+        tabLoginBtn.addEventListener('click', () => {
+            tabLoginBtn.classList.add('active');
+            tabRegisterBtn.classList.remove('active');
+            if (authLoginForm) authLoginForm.style.display = 'block';
+            if (authRegisterForm) authRegisterForm.style.display = 'none';
+        });
+        tabRegisterBtn.addEventListener('click', () => {
+            tabRegisterBtn.classList.add('active');
+            tabLoginBtn.classList.remove('active');
+            if (authRegisterForm) authRegisterForm.style.display = 'block';
+            if (authLoginForm) authLoginForm.style.display = 'none';
+        });
+    }
+
+    // Handle Login Submit
+    if (authLoginForm) {
+        authLoginForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const email = document.getElementById('login-email').value;
+            const password = document.getElementById('login-password').value;
+
+            loginStatusMsg.className = 'auth-status-msg';
+            loginStatusMsg.innerText = 'Signing in...';
+
+            try {
+                const res = await fetch('/api/auth/login', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email, password })
+                });
+                const data = await res.json();
+
+                if (res.ok && data.success) {
+                    loginStatusMsg.classList.add('success');
+                    loginStatusMsg.innerText = data.message;
+                    currentUser = data.user;
+                    localStorage.setItem('elitespace_user', JSON.stringify(currentUser));
+                    updateAuthUI();
+                    setTimeout(() => {
+                        if (authModal) authModal.style.display = 'none';
+                        authLoginForm.reset();
+                        loginStatusMsg.innerText = '';
+                    }, 1200);
+                } else {
+                    loginStatusMsg.classList.add('error');
+                    loginStatusMsg.innerText = data.message || 'Login failed.';
+                }
+            } catch (err) {
+                loginStatusMsg.classList.add('error');
+                loginStatusMsg.innerText = 'Network connection error.';
+            }
+        });
+    }
+
+    // Handle Registration Submit
+    if (authRegisterForm) {
+        authRegisterForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const name = document.getElementById('reg-name').value;
+            const email = document.getElementById('reg-email').value;
+            const password = document.getElementById('reg-password').value;
+
+            regStatusMsg.className = 'auth-status-msg';
+            regStatusMsg.innerText = 'Creating account...';
+
+            try {
+                const res = await fetch('/api/auth/register', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ name, email, password })
+                });
+                const data = await res.json();
+
+                if (res.ok && data.success) {
+                    regStatusMsg.classList.add('success');
+                    regStatusMsg.innerText = data.message;
+                    currentUser = data.user;
+                    localStorage.setItem('elitespace_user', JSON.stringify(currentUser));
+                    updateAuthUI();
+                    setTimeout(() => {
+                        if (authModal) authModal.style.display = 'none';
+                        authRegisterForm.reset();
+                        regStatusMsg.innerText = '';
+                    }, 1200);
+                } else {
+                    regStatusMsg.classList.add('error');
+                    regStatusMsg.innerText = data.message || 'Registration failed.';
+                }
+            } catch (err) {
+                regStatusMsg.classList.add('error');
+                regStatusMsg.innerText = 'Network connection error.';
+            }
+        });
+    }
+
+    // Handle Logout
+    if (logoutBtn) {
+        logoutBtn.addEventListener('click', () => {
+            currentUser = null;
+            localStorage.removeItem('elitespace_user');
+            updateAuthUI();
+        });
+    }
+
+    /* ==========================================================================
+       13. ADMIN DASHBOARD OVERLAY LOGIC
+       ========================================================================== */
+    const adminModal = document.getElementById('admin-modal');
+    const adminCloseBtn = document.getElementById('admin-modal-close');
+    const adminTabLeads = document.getElementById('admin-tab-leads');
+    const adminTabSubs = document.getElementById('admin-tab-subs');
+    const adminLeadsView = document.getElementById('admin-leads-view');
+    const adminSubsView = document.getElementById('admin-subs-view');
+    const adminLeadsTbody = document.getElementById('admin-leads-tbody');
+    const adminSubsTbody = document.getElementById('admin-subs-tbody');
+    const leadsCountSpan = document.getElementById('leads-count');
+    const subsCountSpan = document.getElementById('subs-count');
+
+    if (adminPortalBtn) {
+        adminPortalBtn.addEventListener('click', () => {
+            if (adminModal) adminModal.style.display = 'flex';
+            loadAdminData();
+        });
+    }
+    if (adminCloseBtn) {
+        adminCloseBtn.addEventListener('click', () => {
+            if (adminModal) adminModal.style.display = 'none';
+        });
+    }
+    if (adminModal) {
+        adminModal.addEventListener('click', (e) => {
+            if (e.target === adminModal) adminModal.style.display = 'none';
+        });
+    }
+
+    if (adminTabLeads && adminTabSubs) {
+        adminTabLeads.addEventListener('click', () => {
+            adminTabLeads.classList.add('active');
+            adminTabSubs.classList.remove('active');
+            if (adminLeadsView) adminLeadsView.style.display = 'block';
+            if (adminSubsView) adminSubsView.style.display = 'none';
+        });
+        adminTabSubs.addEventListener('click', () => {
+            adminTabSubs.classList.add('active');
+            adminTabLeads.classList.remove('active');
+            if (adminSubsView) adminSubsView.style.display = 'block';
+            if (adminLeadsView) adminLeadsView.style.display = 'none';
+        });
+    }
+
+    async function loadAdminData() {
+        // Fetch Consultations Leads
+        try {
+            const res = await fetch('/api/consultations');
+            const data = await res.json();
+            if (data.success && data.data) {
+                if (leadsCountSpan) leadsCountSpan.innerText = data.count;
+                if (data.data.length === 0) {
+                    adminLeadsTbody.innerHTML = `<tr><td colspan="6" style="text-align:center;">No consultations booked yet.</td></tr>`;
+                } else {
+                    adminLeadsTbody.innerHTML = data.data.map(item => `
+                        <tr>
+                            <td>#${item.id}</td>
+                            <td>${new Date(item.created_at).toLocaleString()}</td>
+                            <td><strong>${item.name}</strong></td>
+                            <td>${item.email}<br><small>${item.phone}</small></td>
+                            <td><span style="color:var(--accent-gold);">${item.package.toUpperCase()}</span></td>
+                            <td>${item.message}</td>
+                        </tr>
+                    `).join('');
+                }
+            }
+        } catch (err) {
+            adminLeadsTbody.innerHTML = `<tr><td colspan="6" style="color:#e74c3c;text-align:center;">Error loading leads.</td></tr>`;
+        }
+
+        // Fetch Subscribers
+        try {
+            const res = await fetch('/api/subscribers');
+            const data = await res.json();
+            if (data.success && data.data) {
+                if (subsCountSpan) subsCountSpan.innerText = data.count;
+                if (data.data.length === 0) {
+                    adminSubsTbody.innerHTML = `<tr><td colspan="3" style="text-align:center;">No subscribers yet.</td></tr>`;
+                } else {
+                    adminSubsTbody.innerHTML = data.data.map(item => `
+                        <tr>
+                            <td>#${item.id}</td>
+                            <td>${new Date(item.created_at).toLocaleString()}</td>
+                            <td><strong>${item.email}</strong></td>
+                        </tr>
+                    `).join('');
+                }
+            }
+        } catch (err) {
+            adminSubsTbody.innerHTML = `<tr><td colspan="3" style="color:#e74c3c;text-align:center;">Error loading subscribers.</td></tr>`;
+        }
+    }
 
 });
+
+

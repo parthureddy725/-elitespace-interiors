@@ -38,13 +38,13 @@
             <!-- Desktop Nav Links -->
             <nav class="nav-links">
                 <a href="#home" class="nav-link active">Home</a>
-                <a href="#about" class="nav-link">About</a>
                 <a href="#services" class="nav-link">Services</a>
                 <a href="#portfolio" class="nav-link">Portfolio</a>
-                <a href="#why-choose-us" class="nav-link">Why Us</a>
                 <a href="#pricing" class="nav-link">Pricing</a>
                 <a href="#process" class="nav-link">Process</a>
                 <a href="#contact" class="nav-link">Contact</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#why-choose-us" class="nav-link">Why Us</a>
             </nav>
             
             <div class="nav-actions">
@@ -53,6 +53,18 @@
                     <i class="fa-solid fa-moon moon-icon"></i>
                     <i class="fa-solid fa-sun sun-icon"></i>
                 </button>
+                
+                <!-- Auth Container -->
+                <div id="auth-nav-container" class="auth-nav-container">
+                    <button id="open-auth-btn" class="btn btn-outline-gold btn-auth-trigger">
+                        <i class="fa-solid fa-user-lock"></i> <span>Sign In</span>
+                    </button>
+                    <div id="user-profile-badge" class="user-profile-badge" style="display: none;">
+                        <span id="user-name-display" class="user-name-display"></span>
+                        <button id="admin-portal-btn" class="btn-admin-tag" style="display: none;"><i class="fa-solid fa-chart-line"></i> Admin Portal</button>
+                        <button id="logout-btn" class="btn-logout" title="Sign Out"><i class="fa-solid fa-right-from-bracket"></i></button>
+                    </div>
+                </div>
                 
                 <!-- CTA Button -->
                 <a href="#contact" class="btn btn-nav">Consult Now</a>
@@ -99,64 +111,12 @@
                 </div>
             </div>
             <div class="scroll-indicator">
-                <a href="#about">
+                <a href="#services">
                     <span class="mouse">
                         <span class="wheel"></span>
                     </span>
                     <span class="scroll-text">Scroll Down</span>
                 </a>
-            </div>
-        </section>
-
-        <!-- About Us Section -->
-        <section id="about" class="about-section section-padding">
-            <div class="container grid-2">
-                <div class="about-img-container reveal-left">
-                    <div class="about-img-frame">
-                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="EliteSpace Luxury Lounge" class="about-img-main">
-                        <div class="experience-badge">
-                            <span class="exp-num" data-target="15">0</span>
-                            <span class="exp-text">Years of<br>Excellence</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-content reveal-right">
-                    <span class="section-tag">About Our Studio</span>
-                    <h2 class="section-title">Crafting Elegant Environments That Inspire</h2>
-                    <p class="about-description">At EliteSpace Interiors, we believe that an interior space is a reflection of the soul. For over 15 years, our studio has worked alongside selective clients to transform standard architectures into spectacular, functional works of art.</p>
-                    
-                    <div class="about-pillars">
-                        <div class="pillar">
-                            <div class="pillar-icon"><i class="fa-solid fa-bullseye"></i></div>
-                            <div class="pillar-text">
-                                <h3>Our Mission</h3>
-                                <p>To fuse architectural precision with elegant artistry, delivering highly customized interior solutions that enrich lives and enhance efficiency.</p>
-                            </div>
-                        </div>
-                        <div class="pillar">
-                            <div class="pillar-icon"><i class="fa-solid fa-eye"></i></div>
-                            <div class="pillar-text">
-                                <h3>Our Vision</h3>
-                                <p>To set new standards in global interior luxury, championing sustainable, innovative, and visually timeless design environments.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="about-stats">
-                        <div class="stat-item">
-                            <span class="stat-count" data-target="450">0</span><span class="stat-plus">+</span>
-                            <p class="stat-label">Projects Completed</p>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-count" data-target="25">0</span><span class="stat-plus">+</span>
-                            <p class="stat-label">Design Experts</p>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-count" data-target="100">0</span><span class="stat-plus">%</span>
-                            <p class="stat-label">Happy Clients</p>
-                        </div>
-                    </div>
-                </div>
             </div>
         </section>
 
@@ -340,70 +300,6 @@
                             <h3 class="project-title">Copper Culinary</h3>
                             <p class="project-desc">Contemporary open kitchen featuring custom brushed copper handles and lighting.</p>
                             <span class="view-project-btn"><i class="fa-solid fa-expand"></i> View Detail</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Why Choose Us Section -->
-        <section id="why-choose-us" class="why-section section-padding section-bg">
-            <div class="container grid-2 align-center">
-                <div class="why-content reveal-left">
-                    <span class="section-tag">Why EliteSpace</span>
-                    <h2 class="section-title">The Art of Flawless Execution</h2>
-                    <p class="why-description">We combine unparalleled architectural insight with a client-centered methodology to deliver luxury interiors on time, every time.</p>
-                    
-                    <div class="features-list">
-                        <!-- Feature 1 -->
-                        <div class="feature-item">
-                            <div class="feature-icon"><i class="fa-solid fa-pencil-ruler"></i></div>
-                            <div class="feature-details">
-                                <h3>Experienced Architects & Designers</h3>
-                                <p>Our team comprises award-winning interior designers and project engineers with combined decades of premium residential experience.</p>
-                            </div>
-                        </div>
-                        <!-- Feature 2 -->
-                        <div class="feature-item">
-                            <div class="feature-icon"><i class="fa-solid fa-sliders"></i></div>
-                            <div class="feature-details">
-                                <h3>Fully Customized Solutions</h3>
-                                <p>No pre-made templates. We analyze your structural space and personal style to create a design uniquely tailored for you.</p>
-                            </div>
-                        </div>
-                        <!-- Feature 3 -->
-                        <div class="feature-item">
-                            <div class="feature-icon"><i class="fa-solid fa-wallet"></i></div>
-                            <div class="feature-details">
-                                <h3>Affordable Luxury Pricing</h3>
-                                <p>Uncompromised premium quality at transparent and competitive prices. Direct tie-ups with premium luxury manufacturers.</p>
-                            </div>
-                        </div>
-                        <!-- Feature 4 -->
-                        <div class="feature-item">
-                            <div class="feature-icon"><i class="fa-solid fa-clock"></i></div>
-                            <div class="feature-details">
-                                <h3>Strict On-Time Delivery</h3>
-                                <p>We respect deadlines. Through advanced project management systems, we consistently deliver projects within agreed timelines.</p>
-                            </div>
-                        </div>
-                        <!-- Feature 5 -->
-                        <div class="feature-item">
-                            <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="feature-details">
-                                <h3>100% Client Satisfaction</h3>
-                                <p>We don't step away from a project until every single detail meets your standard and aligns with your dream vision.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="why-visual-container reveal-right">
-                    <div class="why-collage">
-                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=700&q=80" alt="Luxury Lounge Project Showcase" class="why-img-large">
-                        <div class="satisfaction-badge">
-                            <div class="badge-star"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                            <p class="badge-tag">5 Star Luxury Agency</p>
                         </div>
                     </div>
                 </div>
@@ -707,6 +603,122 @@
             </div>
         </section>
 
+        <!-- About Us Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container grid-2">
+                <div class="about-img-container reveal-left">
+                    <div class="about-img-frame">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="EliteSpace Luxury Lounge" class="about-img-main">
+                        <div class="experience-badge">
+                            <span class="exp-num" data-target="15">0</span>
+                            <span class="exp-text">Years of<br>Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal-right">
+                    <span class="section-tag">About Our Studio</span>
+                    <h2 class="section-title">Crafting Elegant Environments That Inspire</h2>
+                    <p class="about-description">At EliteSpace Interiors, we believe that an interior space is a reflection of the soul. For over 15 years, our studio has worked alongside selective clients to transform standard architectures into spectacular, functional works of art.</p>
+                    
+                    <div class="about-pillars">
+                        <div class="pillar">
+                            <div class="pillar-icon"><i class="fa-solid fa-bullseye"></i></div>
+                            <div class="pillar-text">
+                                <h3>Our Mission</h3>
+                                <p>To fuse architectural precision with elegant artistry, delivering highly customized interior solutions that enrich lives and enhance efficiency.</p>
+                            </div>
+                        </div>
+                        <div class="pillar">
+                            <div class="pillar-icon"><i class="fa-solid fa-eye"></i></div>
+                            <div class="pillar-text">
+                                <h3>Our Vision</h3>
+                                <p>To set new standards in global interior luxury, championing sustainable, innovative, and visually timeless design environments.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-count" data-target="450">0</span><span class="stat-plus">+</span>
+                            <p class="stat-label">Projects Completed</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-count" data-target="25">0</span><span class="stat-plus">+</span>
+                            <p class="stat-label">Design Experts</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-count" data-target="100">0</span><span class="stat-plus">%</span>
+                            <p class="stat-label">Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section id="why-choose-us" class="why-section section-padding section-bg">
+            <div class="container grid-2 align-center">
+                <div class="why-content reveal-left">
+                    <span class="section-tag">Why EliteSpace</span>
+                    <h2 class="section-title">The Art of Flawless Execution</h2>
+                    <p class="why-description">We combine unparalleled architectural insight with a client-centered methodology to deliver luxury interiors on time, every time.</p>
+                    
+                    <div class="features-list">
+                        <!-- Feature 1 -->
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-pencil-ruler"></i></div>
+                            <div class="feature-details">
+                                <h3>Experienced Architects & Designers</h3>
+                                <p>Our team comprises award-winning interior designers and project engineers with combined decades of premium residential experience.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 2 -->
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-sliders"></i></div>
+                            <div class="feature-details">
+                                <h3>Fully Customized Solutions</h3>
+                                <p>No pre-made templates. We analyze your structural space and personal style to create a design uniquely tailored for you.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 3 -->
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-wallet"></i></div>
+                            <div class="feature-details">
+                                <h3>Affordable Luxury Pricing</h3>
+                                <p>Uncompromised premium quality at transparent and competitive prices. Direct tie-ups with premium luxury manufacturers.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 4 -->
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div class="feature-details">
+                                <h3>Strict On-Time Delivery</h3>
+                                <p>We respect deadlines. Through advanced project management systems, we consistently deliver projects within agreed timelines.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 5 -->
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+                            <div class="feature-details">
+                                <h3>100% Client Satisfaction</h3>
+                                <p>We don't step away from a project until every single detail meets your standard and aligns with your dream vision.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="why-visual-container reveal-right">
+                    <div class="why-collage">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=700&q=80" alt="Luxury Lounge Project Showcase" class="why-img-large">
+                        <div class="satisfaction-badge">
+                            <div class="badge-star"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            <p class="badge-tag">5 Star Luxury Agency</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <!-- Footer -->
@@ -727,10 +739,11 @@
                 <h4>Quick Links</h4>
                 <ul>
                     <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About Studio</a></li>
                     <li><a href="#services">Our Services</a></li>
                     <li><a href="#portfolio">Project Gallery</a></li>
                     <li><a href="#pricing">Luxury Packages</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="#about">About Studio</a></li>
                 </ul>
             </div>
             
@@ -783,6 +796,114 @@
         <span class="lightbox-close">&times;</span>
         <img class="lightbox-content" id="lightbox-img" alt="Enlarged Portfolio Project">
         <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+
+    <!-- Authentication Modal -->
+    <div id="auth-modal" class="auth-modal-overlay" style="display: none;">
+        <div class="auth-modal-card">
+            <button id="auth-modal-close" class="auth-close-btn">&times;</button>
+            <div class="auth-tabs">
+                <button id="tab-login-btn" class="auth-tab-btn active">Sign In</button>
+                <button id="tab-register-btn" class="auth-tab-btn">Register</button>
+            </div>
+            
+            <!-- Login Form -->
+            <form id="auth-login-form" class="auth-form">
+                <h3>Welcome Back</h3>
+                <p class="auth-sub">Enter your credentials to access your account.</p>
+                
+                <div class="form-group">
+                    <input type="email" id="login-email" required placeholder=" ">
+                    <label for="login-email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+                </div>
+                
+                <div class="form-group">
+                    <input type="password" id="login-password" required placeholder=" ">
+                    <label for="login-password"><i class="fa-solid fa-key"></i> Password</label>
+                </div>
+                
+                <div class="auth-hint">
+                    <small>💡 <strong>Default Accounts:</strong><br>
+                    • Admin: <code>admin@elitespace.com</code> / <code>admin123</code><br>
+                    • Customer: <code>customer@elitespace.com</code> / <code>client123</code></small>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-block">Sign In <i class="fa-solid fa-arrow-right-to-bracket"></i></button>
+                <div id="login-status-msg" class="auth-status-msg"></div>
+            </form>
+            
+            <!-- Register Form -->
+            <form id="auth-register-form" class="auth-form" style="display: none;">
+                <h3>Create Account</h3>
+                <p class="auth-sub">Join EliteSpace for personalized luxury design services.</p>
+                
+                <div class="form-group">
+                    <input type="text" id="reg-name" required placeholder=" ">
+                    <label for="reg-name"><i class="fa-solid fa-user"></i> Full Name</label>
+                </div>
+                
+                <div class="form-group">
+                    <input type="email" id="reg-email" required placeholder=" ">
+                    <label for="reg-email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+                </div>
+                
+                <div class="form-group">
+                    <input type="password" id="reg-password" required placeholder=" " minlength="6">
+                    <label for="reg-password"><i class="fa-solid fa-lock"></i> Password (min 6 chars)</label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-block">Create Account <i class="fa-solid fa-user-plus"></i></button>
+                <div id="reg-status-msg" class="auth-status-msg"></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard Modal Overlay -->
+    <div id="admin-modal" class="admin-modal-overlay" style="display: none;">
+        <div class="admin-modal-card">
+            <div class="admin-header">
+                <h2><i class="fa-solid fa-shield-halved"></i> EliteSpace Admin Dashboard</h2>
+                <button id="admin-modal-close" class="admin-close-btn">&times;</button>
+            </div>
+            
+            <div class="admin-tabs">
+                <button id="admin-tab-leads" class="admin-tab-btn active"><i class="fa-solid fa-clipboard-list"></i> Consultation Leads (<span id="leads-count">0</span>)</button>
+                <button id="admin-tab-subs" class="admin-tab-btn"><i class="fa-solid fa-paper-plane"></i> Subscribers (<span id="subs-count">0</span>)</button>
+            </div>
+            
+            <div id="admin-leads-view" class="admin-table-container">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Date</th>
+                            <th>Name</th>
+                            <th>Contact</th>
+                            <th>Package</th>
+                            <th>Message</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-leads-tbody">
+                        <tr><td colspan="6" class="text-center">Loading consultations...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div id="admin-subs-view" class="admin-table-container" style="display: none;">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Subscribed Date</th>
+                            <th>Email Address</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-subs-tbody">
+                        <tr><td colspan="3" class="text-center">Loading subscribers...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
     </div>
 
     <!-- Scripts -->
